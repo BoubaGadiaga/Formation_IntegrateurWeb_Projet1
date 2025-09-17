@@ -1,0 +1,47 @@
+/*import Google Fonts - Raleway*/
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Design System*/
+:root {
+    /* Colors */
+    --main-blue: #0065FC;
+    --light-blue: #DEEBFF;
+    --light-gray: #F2F2F2;
+    --light-black: rgba(0, 0, 0, 0.5);
+    --activite-color: rgba(0, 0, 0, 0.9);
+
+    /*Text configuration*/
+    --body-font: 'Raleway', sans-serif;
+
+    --body-weight: bold;
+
+    --head-font-size: 15.2px;
+    --title-font-size: 12.4px;
+    --body-font-size: 11px;
+    --price-font-size: 9.6px;
+
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--body-font);
+    font-weight: var(--body-weight);
+    margin-left: 34px;
+}
+a, p {
+    font-size: var(--body-font-size);
+    color: var(--light-black);
+    text-decoration: none;
+}
+h1 {
+    font-size: var(--head-font-size);
+}
+h2 {
+    font-size: var(--title-font-size);
+}
+h6 {
+    font-size: var(--price-font-size);
+}
