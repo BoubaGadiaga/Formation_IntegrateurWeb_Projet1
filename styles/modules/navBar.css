@@ -1,0 +1,18 @@
+/* Styles pour la barre de navigation */
+.nav-header {
+    display: flex;
+    gap: 33px;
+}
+
+.nav-header a {
+    padding-top: 33px; /* Ajustement pour un meilleur alignement */
+    border-top: 2px solid transparent; /* Bordure transparente pour éviter le décalage */
+}
+
+.nav-header a:hover, .nav-header a.active {
+    color: var(--main-blue);
+    border-top-color: var(--main-blue);
+    padding: 33px 17px;
+    box-sizing: border-box;
+}
+
