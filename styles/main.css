@@ -3,6 +3,7 @@
 /*import module styles*/
 @import 'modules/navBar.css';
 @import 'modules/searchBar.css';
+@import 'modules/btnFiltre.css';
 
 /*Design System*/
 :root {
