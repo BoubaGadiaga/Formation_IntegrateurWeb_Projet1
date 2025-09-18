@@ -1,0 +1,25 @@
+.hebergements-card {
+    display: flex;
+    flex-direction: column;
+    width: 169px;
+    height: 139px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
+    justify-content: flex-start;
+}
+
+.hebergements-card img {
+    width: 162px;
+    height: 80px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    display: block;
+    margin: 3px 0 3px 3px;
+    object-fit: cover;
+}
+.hebergements-card p {
+    margin: 6px 0 0 9px;
+}
+.hebergements-card h6, .hebergements-card .stars {
+    margin: 4px 0 0 9px; 
+}
