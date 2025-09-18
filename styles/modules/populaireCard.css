@@ -1,0 +1,32 @@
+.populaire-card {
+    display: flex;
+    flex-direction: row;
+    width: 237px;
+    height: 100px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+.populaire-card img {
+    width: 85px;
+    height: 92px;
+    border-bottom-left-radius: 12px;
+    border-top-left-radius: 12px;
+    margin: 4px 15px 0 3px;
+    object-fit: cover;
+}
+.info-populaire {
+    margin: 0;
+}
+.info-populaire p {
+    margin-top: 11px; 
+}
+.info-populaire h6 {
+    margin-top: 5px; 
+}
+.info-populaire .stars {
+    margin-top: 30px; 
+}
