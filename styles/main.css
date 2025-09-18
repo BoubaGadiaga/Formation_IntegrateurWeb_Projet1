@@ -7,6 +7,8 @@
 @import 'modules/iconInfo.css';
 @import 'modules/hbgCard.css';
 @import 'modules/populaireCard.css';
+/*import page styles*/
+@import 'style.css';
 
 /*Design System*/
 :root {
@@ -28,7 +30,7 @@
     --price-font-size: 9.6px;
 
 }
-* {
+*{
     margin: 0;
     padding: 0;
 }

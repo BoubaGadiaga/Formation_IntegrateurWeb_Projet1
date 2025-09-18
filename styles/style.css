@@ -1,0 +1,15 @@
+/*---------------HEADER---------------*/
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+header img {
+    margin-left: 13px;
+    width: 65.79px;
+    height: 31px;
+}
+
+
