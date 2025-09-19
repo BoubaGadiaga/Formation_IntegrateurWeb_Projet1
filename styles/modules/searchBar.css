@@ -20,8 +20,7 @@
     justify-content: center;
 }
 .icon-location i {
-    width: 9.73px;
-    height: 12.97px;
+    font-size: 12px;
     color: black;
 }
 /*Deuxieme partie de la barre de recherche*/

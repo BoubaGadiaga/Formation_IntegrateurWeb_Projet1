@@ -25,6 +25,8 @@
 }
 .icon-filtre i {
     color: var(--main-blue);
+    font-size: 15px;
+    line-height: 1;
 }
 
 .btn-filtre h2 {

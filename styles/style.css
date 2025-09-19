@@ -12,4 +12,34 @@ header img {
     height: 31px;
 }
 
-
+/*----------Partie recherche---------*/
+.searchPart h1 {
+    margin-bottom: 4px;
+}
+.searchPart p {
+    font-weight: 500;
+}
+.searchPart > p {
+    margin-bottom: 11px;
+}
+.searchBar {
+    margin-bottom: 22px;
+}
+.filtre {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+.filtre > h2 {
+    margin-right: 2px;
+}
+i.material-symbols-outlined {
+    font-size: 20px;
+}
+.info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
