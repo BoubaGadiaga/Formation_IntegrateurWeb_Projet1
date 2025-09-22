@@ -6,6 +6,7 @@
     border-radius: 12px;
     box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
     justify-content: flex-start;
+    background-color: white;
 }
 
 .hebergements-card img {
@@ -19,6 +20,7 @@
 }
 .hebergements-card p {
     margin: 6px 0 0 9px;
+    color: black;
 }
 .hebergements-card h6, .hebergements-card .stars {
     margin: 4px 0 0 9px; 

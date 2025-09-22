@@ -43,3 +43,60 @@ i.material-symbols-outlined {
     gap: 8px;
     margin-bottom: 25px;
 }
+
+/*------------Hébergements-----------*/
+#hebergementPart {
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    margin-bottom: 45px;
+}
+.hebergements {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-gray);
+    height: 427px;
+    box-sizing: border-box;
+    padding-top: 30px;
+    border-radius: 12px;
+}
+.hebergements-marseille {
+    width: 606px;
+    padding-left: 28px; 
+}
+.hebergements-populaire {  
+    width: 289px;
+    padding-left: 26px;
+}
+.hebergements-conteneur {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: first baseline;
+    gap: 21px;
+    margin-bottom: 26px;
+}
+.populaire-conteneur {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+.hebergements-conteneur + a {
+    color: black;
+}
+.hebergements-marseille h1 {
+    margin-bottom: 13px;
+}
+.populaire-header {
+    display: flex;
+    align-items: center;
+    gap: 62px;
+    height: max-content;
+    margin-bottom: 16px;
+}
+.fa-solid.fa-star {
+    color: var(--main-blue);
+    font-size: 8px;
+}
+.fa-solid.fa-star--gray {
+    color: #CECECE;
+}
