@@ -100,3 +100,65 @@ i.material-symbols-outlined {
 .fa-solid.fa-star--gray {
     color: #CECECE;
 }
+
+/*------------Activités-----------*/
+#activitePart h1 {
+    margin-bottom: 15px;
+}
+.activites-conteneur {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 38px;
+    height: 310px;
+}
+.activites-conteneur img {
+    width: 210px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 12px 12px 0px 0px;
+}
+.activites-conteneur p {
+    margin-left: 12.5px;
+    color: var(--activite-color);
+}
+.activite-card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    box-sizing: border-box;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
+}
+.activite-card.normal img {
+    height: 268px;
+}
+.activite-card-groupe {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.fort-pomegues {
+    height: 164px;
+}
+.fort-pomegues img {
+    height: 124px;
+}
+.ile-frioul {
+    height: 120px;
+}
+.ile-frioul img {
+    height: 84px;
+}
+.notre-dame-de-la-garde {
+    height: 137px;
+}
+.notre-dame-de-la-garde img {
+    height: 96px;
+}
+.parc-longchamp {
+    height: 144px;
+}
+.parc-longchamp img {
+    height: 104px;
+}
