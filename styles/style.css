@@ -162,3 +162,21 @@ i.material-symbols-outlined {
 .parc-longchamp img {
     height: 104px;
 }
+
+/*------------Footer-----------*/
+footer {
+    padding: 31px 0 35px 31px;;
+    background-color: var(--light-gray);
+    display: flex; 
+}
+footer div {
+    display: flex;
+    flex-direction: column;
+    margin-right: 152px;
+}
+footer h2 {
+    margin-bottom: 13px;
+}
+footer a {
+    margin-bottom: 8px;
+}
