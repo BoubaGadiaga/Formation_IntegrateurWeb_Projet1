@@ -39,7 +39,8 @@
 body {
     font-family: var(--body-font);
     font-weight: var(--body-weight);
-    margin-left: 34px;
+    margin: 0;
+    padding: 0 3.4%;
     box-sizing: border-box;
 }
 a, p {

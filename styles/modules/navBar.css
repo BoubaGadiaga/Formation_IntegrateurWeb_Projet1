@@ -7,7 +7,7 @@
 .nav-header a {
     padding-top: 33px; /* Ajustement pour un meilleur alignement */
     border-top: 2px solid transparent; /* Bordure transparente pour éviter le décalage */
-    margin-right: 55px;
+    margin-right: 17px;
 }
 
 .nav-header a:hover, .nav-header a.active {
