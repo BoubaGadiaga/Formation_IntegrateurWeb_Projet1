@@ -1,0 +1,15 @@
+.icon-info {
+    width: 16px; 
+    height: 16px; 
+    border-radius: 50%;
+    background-color: white;
+    border: solid 2px var(--light-gray);
+    box-sizing: content-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon-info .fa-solid.fa-info {
+    color: var(--main-blue);
+    font-size: 12px;
+}
