@@ -1,10 +1,10 @@
 .hebergements-card {
     display: flex;
     flex-direction: column;
-    width: 28%;
-    min-width: 169px;
-    height: 33%;
-    min-height: 139px;
+    min-width: 28%;
+    width: 169px;
+    min-height: 33%;
+    height: 139px;
     border-radius: 12px;
     box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
     justify-content: flex-start;
@@ -12,12 +12,12 @@
 }
 
 .hebergements-card img {
-    width: 96%;
-    min-width: 162px;
+    min-width: 96%;
+    width: 162px;
+    min-height: 57%;
     height: 80px;
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
-    display: block;
     margin: 0 auto;
     margin-top: 3px;
     object-fit: cover;
@@ -28,4 +28,21 @@
 }
 .hebergements-card h6, .hebergements-card .stars {
     margin: 4px 0 0 9px; 
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    .hebergements-card {
+        width: 131px;
+        height: 107px;
+    }
+    .hebergements-card img {
+        height: 62px;
+        width: 126px;
+    }
+    .hebergements-card p {
+        margin: 3px 0 0 6px;
+    }
+    .hebergements-card h6, .hebergements-card .stars {
+        margin: 2px 0 0 6px; 
+    }
 }

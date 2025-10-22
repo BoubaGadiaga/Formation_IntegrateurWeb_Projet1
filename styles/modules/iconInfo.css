@@ -13,3 +13,14 @@
     color: var(--main-blue);
     font-size: 12px;
 }
+
+@media screen and (max-width: 768px) {
+    .icon-info {
+        width: 12.3px; 
+        height: 12.3px; 
+        border: solid 1.55px var(--light-gray);
+    }
+    .icon-info .fa-solid.fa-info {
+        font-size: 10px;
+    }
+}

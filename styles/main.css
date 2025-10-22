@@ -58,3 +58,13 @@ h6 {
     font-size: var(--price-font-size);
     font-weight: 500;
 }
+
+
+@media screen and (max-width : 768px) {
+    :root {
+        --head-font-size: 11.75px;
+        --title-font-size: 9.6px;
+        --body-font-size: 8.53px;
+        --price-font-size: 7.46px;
+    }
+}

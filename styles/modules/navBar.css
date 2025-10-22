@@ -17,3 +17,16 @@
     box-sizing: border-box;
 }
 
+@media screen and (max-width: 768px) {
+    .nav-header {
+        gap: 20px;
+    }
+    .nav-header a {
+        padding-top: 25px; /* Ajustement pour un meilleur alignement */
+        margin-right: 10px;
+    }
+    .nav-header a:hover, .nav-header a.active {
+        padding: 25px 10px;
+    }
+}
+

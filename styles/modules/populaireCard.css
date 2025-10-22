@@ -1,8 +1,8 @@
 .populaire-card {
     display: flex;
     flex-direction: row;
-    width: 82%;
-    min-width: 237px;
+    min-width: 82%;
+    width: 237px;
     height: 100px;
     border-radius: 12px;
     box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
@@ -13,10 +13,10 @@
 }
 
 .populaire-card img {
-    width: 36%;
-    min-width: 85px;
-    height: 92%;
-    min-height: 92px;
+    min-width: 36%;
+    width: 85px;
+    min-height: 92%;
+    height: 92px;
     border-bottom-left-radius: 12px;
     border-top-left-radius: 12px;
     margin: 4px 15px 0 3px;
@@ -34,4 +34,25 @@
 }
 .info-populaire .stars {
     margin-top: 30px; 
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    .populaire-card {
+        width: 183px;
+        height: 77.3px;
+    }
+    .populaire-card img {
+        width: 66px;
+        height: 71px;
+        margin: 3px 10px 0 3px;
+    }
+    .info-populaire p {
+        margin-top: 8px; 
+    }
+    .info-populaire h6 {
+        margin-top: 3px; 
+    }
+    .info-populaire .stars {
+        margin-top: 15px; 
+    }
 }

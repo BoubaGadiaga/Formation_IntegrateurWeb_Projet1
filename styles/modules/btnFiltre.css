@@ -32,3 +32,20 @@
 .btn-filtre h2 {
     margin-right: 14px;
 }
+
+@media screen and (min-width: 768px ) and (max-width: 992px) {
+    .btn-filtre {
+        height: 27px;
+    }
+    .icon-filtre {
+        width: 27px;
+        height: 27px;
+        margin-right: 6px;
+    }
+    .icon-filtre i {
+        font-size: 11px;
+    }
+    .btn-filtre h2 {
+        margin-right: 10px;
+    }
+}
