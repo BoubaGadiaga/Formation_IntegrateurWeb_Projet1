@@ -32,3 +32,20 @@ Il est important d’utiliser des balises sémantiques (type main, header, nav, 
 Le code doit être valide aux validateurs W3C HTML et CSS.
 La maquette doit être compatible avec les dernières versions de Google Chrome et de Mozilla Firefox. Il faudra tester le prototype sur ces deux navigateurs.
 Le code ne doit pas être versionné avec Git.
+
+🔹 AVEUX
+
+Je tiens à préciser que je ne suis pas un élève ayant achété la formation diplomate d'OpenClassrooms.
+J’ai réalisé ce projet de manière autonome, en suivant des ressources et tutoriels disponibles en ligne, ainsi qu’en consultant différents dépôts GitHub publics pour avoir les images desktop et telephone de la maquette(même si après j'ai retrouver les ressources grace a une recherche sur iphone qui n'etait pas dispo sur pc donc ne m'ont pas servi).
+
+La refonte de la maquette, la structuration du code HTML et CSS, ainsi que la majorité du travail d’intégration et de responsive design ont été effectués entièrement par moi-même mais j'avoue avoir demander a ChatGPT et Gemini d'être mes mentors pour m'aider dans certains glocages.
+Les effets d’animations finaux du dernier commit avant cet AVEU ont été réalisés à au moins 80% par Gemini parce que j'avais la flemme de faire les effects d'où le fait qu'il n'yas pas de prototype avec la maquette que j'ai faite. Ils m’ont également aidé à corriger certaines erreurs dans mes commits Git.
+
+Je précise que tout le contenu principal, la logique d’organisation, la reproduction de la maquette et la gestion du projet ont été faits par moi-même.
+
+Enfin, voici le lien de la maquette que j'ai realisé même si ca ne vaut pas la maquette réel d'OpenClassrooms que n'ai pas eu utilisés :
+
+Liens :
+https://www.figma.com/design/TquoRarrgzRSU2gqySQKGv/Maquette-Booki?m=auto&t=AsWT9AMeI6VXmYMD-6
+
+Merci pour votre compréhension et ce message a été généré par ChatGPT avec un peu de modif de ma part.
