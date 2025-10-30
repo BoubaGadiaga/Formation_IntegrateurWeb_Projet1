@@ -36,6 +36,15 @@
     margin-top: 30px; 
 }
 
+/* Styles des Cartes d'hébergement (Ajout de l'effet de survol/activation) */
+.populaire-card:hover {
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25); /* Ombre plus forte pour "lever" la carte */
+    transform: translateY(-3px); /* Déplacement léger vers le haut */
+}
+.populaire-card:active {
+    opacity: 0.8; /* Légère opacité pour l'état d'activation */
+}
+
 @media screen and (min-width: 768px) and (max-width: 992px) {
     .populaire-card {
         width: 183px;

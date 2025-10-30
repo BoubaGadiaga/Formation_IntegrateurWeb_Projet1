@@ -33,6 +33,21 @@
     margin-right: 14px;
 }
 
+/* Styles des boutons de filtre (Ajout de l'effet de survol) */
+.btn-filtre:hover {
+    background-color: var(--main-blue); /* Remplissage bleu au survol */
+    border-color: var(--main-blue);
+}
+.btn-filtre:hover h2 {
+    color: white; /* Texte en blanc au survol */
+}
+.btn-filtre:hover .icon-filtre {
+    background-color: var(--main-blue); /* Le cercle de l'icône est bleu */
+}
+.btn-filtre:hover .icon-filtre i {
+    color: white; /* Icône en blanc */
+}
+
 @media screen and (min-width: 768px ) and (max-width: 992px) {
     .btn-filtre {
         height: 27px;

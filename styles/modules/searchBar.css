@@ -28,6 +28,7 @@
     width: 164px;
 }
 .input input{
+    height: 100%;
     width: 100%;
     border: none;
     padding-left: 15px;
@@ -53,6 +54,30 @@
 }
 .search i {
     display: none;
+}
+
+/* Styles du bouton de recherche (Ajout de l'effet de survol) */
+.searchBar:hover {
+    border-color: var(--main-blue);
+}
+.search:hover a {
+    background-color: var(--main-blue); /* Couleur principale au survol */
+    color: white; /* Texte en blanc */
+    text-shadow: 0px 2px 7px whitesmoke;
+}
+.search:hover .fa-magnifying-glass {
+    color: white;
+}
+
+.searchBar .fa-solid.fa-location-dot:hover {
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15);
+}
+
+/* 2. Nouveau style de survol et de focus (pour un meilleur feedback) */
+.searchBar input[type="search"]:hover,
+.searchBar input[type="search"]:focus {
+    border: none; /* La bordure devient bleue au survol ou au focus */
+    outline: none; /* Retire la mise en évidence par défaut du navigateur */
 }
 
 @media screen and (min-width: 768px) and (max-width: 992px) {

@@ -106,6 +106,9 @@ i.material-symbols-outlined {
 .fa-solid.fa-star--gray {
     color: #CECECE;
 }
+.hebergements-marseille a h2:hover {
+    text-decoration: underline;
+}
 
 /*------------Activités-----------*/
 #activitePart h1 {
@@ -173,6 +176,14 @@ i.material-symbols-outlined {
 .parc-longchamp img {
     height: 104px;
 }
+/* Styles des Cartes d'activité (Ajout de l'effet de survol/activation) */
+.activite-card:hover {
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25); /* Ombre plus forte pour "lever" la carte */
+    transform: translateY(-3px); /* Déplacement léger vers le haut */
+}
+.activite-card:active {
+    opacity: 0.8; /* Légère opacité pour l'état d'activation */
+}
 
 /*------------Footer-----------*/
 footer {
@@ -192,7 +203,13 @@ footer h2 {
 footer a {
     margin-bottom: 8px;
 }
+/*------------Styles liens footer hover-----------*/
+footer a:hover {
+    text-decoration: underline;
+}
 
+/*------------Media Queries-----------*/
+/*------------VERSION TABLETTE---------------*/
 @media screen and (min-width: 768px) and (max-width: 992px) {
     /*---------------HEADER---------------*/
     header img {
@@ -308,6 +325,7 @@ footer a {
     }
 }
 
+/*------------VERSION MOBILE---------------*/
 @media screen and (max-width: 767px) {
     /*---------------HEADER---------------*/
     header {
