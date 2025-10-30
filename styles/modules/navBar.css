@@ -14,10 +14,10 @@
     color: var(--main-blue);
     border-top-color: var(--main-blue);
     padding: 33px 17px;
-    box-sizing: border-box;
+    box-sizing: content-box;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 992px) and (min-width: 768px) {
     .nav-header {
         gap: 20px;
     }
@@ -27,6 +27,34 @@
     }
     .nav-header a:hover, .nav-header a.active {
         padding: 25px 10px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .nav-header {
+        gap: 0;
+        width: 100%;
+    }
+    .nav-header a {
+        flex: 1;
+        padding-top: 20px; /* Ajustement pour un meilleur alignement */
+        text-align: center;
+        font-size: var(--body-font-size);
+        border-top: none;
+        border-bottom: 3px solid var(--light-gray);
+        padding: 14px 0px;
+        margin-right: 0;
+    }
+    .nav-header a.active {
+        border-bottom-color: var(--main-blue);
+        padding: 14px 0px;
+        margin-right: 0;
+    }
+    .nav-header a:hover {
+        color: black; /* Si vous voulez metez la couleur main-blue au hover sur mobile, remplacez black par var(--main-blue)*/
+        border-bottom-color: black;
+        padding: 14px 0px;
+        margin-right: 0;
     }
 }
 

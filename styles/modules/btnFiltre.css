@@ -49,3 +49,21 @@
         margin-right: 10px;
     }
 }
+
+@media screen and (max-width: 767px) {
+    .btn-filtre {
+        height: 39.5px;
+    }
+    .icon-filtre {
+        width: 39.5px;
+        height: 39.5px;
+        margin-right: 8px;
+    }
+    .icon-filtre i {
+        font-size: 15px;
+    }
+    .btn-filtre h2 {
+        margin-right: 14px;
+        display: block;
+    }
+}

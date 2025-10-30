@@ -51,8 +51,11 @@
     text-decoration: none;
     color: white;
 }
+.search i {
+    display: none;
+}
 
-@media screen and (max-width: 768px) {
+@media screen and (min-width: 768px) and (max-width: 992px) {
     .searchBar {
         min-height: 27px;
         width: 226px;
@@ -68,5 +71,31 @@
     }
     .search {
         width: 72px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .searchBar {
+        min-height: 40.15px;
+        width: 272px;
+    }
+    .icon-location {
+        width: 42px;
+    }
+    .icon-location i {
+        font-size: 14px;
+    }
+    .input {
+        width: 191px;
+    }
+    .search {
+        width: 39px;
+    }
+    .search h2 {
+        display: none;
+    }
+    .search i {
+        display: block;
+        font-size: 16px;
     }
 }

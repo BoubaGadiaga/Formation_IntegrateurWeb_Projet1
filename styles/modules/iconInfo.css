@@ -14,7 +14,7 @@
     font-size: 12px;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 992px) and (min-width: 768px) {
     .icon-info {
         width: 12.3px; 
         height: 12.3px; 
@@ -22,5 +22,16 @@
     }
     .icon-info .fa-solid.fa-info {
         font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .icon-info {
+        width: 18px; 
+        height: 18px; 
+        border: solid 2.22px var(--light-gray);
+    }
+    .icon-info .fa-solid.fa-info {
+        font-size: 13px;
     }
 }

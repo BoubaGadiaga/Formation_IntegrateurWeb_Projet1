@@ -27,6 +27,7 @@ header img {
 }
 .filtre {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 18px;
     margin-bottom: 26px;
@@ -305,5 +306,170 @@ footer a {
     footer a {
         margin-bottom: 6px;
     }
+}
 
+@media screen and (max-width: 767px) {
+    /*---------------HEADER---------------*/
+    header {
+        flex-flow: column wrap;
+        align-items: center;
+        margin-bottom: 23px;
+        width: 100%;
+    }
+    header img {
+        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 11px;
+        width: 82px;
+        height: 39px;
+    }
+
+    /*----------Partie recherche---------*/
+    .searchPart {
+       margin: 0 5.3125%;
+       margin-bottom: 30px;
+    }
+    .searchPart h1 {
+        margin-bottom: 13px;
+    }
+    .searchPart > p {
+        margin-bottom: 32px;
+    }
+    .searchBar {
+        margin-bottom: 33px;
+    }
+    .filtre {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+    .filtre > h2 {
+        flex-basis: 100%;
+    }
+    i.material-symbols-outlined {
+        font-size: 16px;
+    }
+    .info {
+        gap: 6px;
+        margin-bottom: 18px;
+    }
+
+    /*------------Hébergements-----------*/
+    #hebergementPart {
+        height: auto;
+        margin-bottom: 34px;
+        flex-direction: column-reverse;
+    }
+    .hebergements {
+        width: 100%;
+        height: auto;
+        padding-top: 35px;
+    }
+    .hebergements-marseille {
+        background: white;
+       padding-left: 5.3125%;
+    }
+    .hebergements-populaire {  
+       padding-bottom: 40px;
+       padding-left: 5.3125%;
+       border-radius: 0;
+    }
+    .hebergementsCard-conteneur {
+        gap: 10px;
+        margin-bottom: 26px;
+    }
+    .hebergements-marseille h2 {
+        color: black;
+    }
+    .populaireCard-conteneur {
+        gap: 10px;
+    }
+    .populaire-header {
+        gap: 32px;
+        margin-bottom: 12px;
+    }
+    .fa-solid.fa-star {
+        font-size: 9px;
+    }
+
+    /*------------Activités-----------*/
+    #activitePart {
+        width: 100%;
+        margin-bottom: 40px;
+        padding-left: 5.3125%;
+    }
+    #activitePart h1 {
+        margin-bottom: 20px;
+    }
+    .activites-conteneur {
+        width: 100%;
+        flex-flow: column;
+        gap: 16px;
+        margin-bottom: 24px;
+        height: auto;
+    }
+    .activite-card__width {
+        width: 286px;
+        min-width: 89.375%;
+    }
+    .activite-card {
+        height: auto;
+        min-height: 163px;
+    }
+    .activites-conteneur p {
+        margin-left: 9px;
+    }
+    .activite-card img {
+        width: 100%;
+        height: 115px;
+        min-height: 70.55%;
+    }
+    .activite-card-groupe {
+        gap: 16px;
+    }
+    .activite-card.normal img {
+        height: 115px;
+    }
+    .fort-pomegues {
+        height: auto;
+    }
+    .fort-pomegues img {
+        height: 115px;
+    }
+    .ile-frioul {
+        height: auto;
+    }
+    .ile-frioul img {
+        height: 115px;
+    }
+    .notre-dame-de-la-garde {
+        height: auto;
+    }
+    .notre-dame-de-la-garde img {
+        height: 115px;
+    }
+    .parc-longchamp {
+        height: auto;
+    }
+    .parc-longchamp img {
+        height: 115px;
+    }
+    /*------------Footer-----------*/
+    footer {
+        flex-flow: column;
+        align-items: flex-start;
+        padding: 40px 0 25px 5.3125%;
+        margin: 0;
+        gap: 20px;
+    }
+    footer div {
+        margin-right: 0;
+        margin-bottom: 27px;
+    }
+    footer h2 {
+        margin-bottom: 17px;
+    }
+    footer a {
+        margin-bottom: 10px;
+    }
+    
 }

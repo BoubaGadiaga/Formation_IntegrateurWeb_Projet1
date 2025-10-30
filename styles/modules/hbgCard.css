@@ -46,3 +46,23 @@
         margin: 2px 0 0 6px; 
     }
 }
+@media screen and (max-width: 767px) {
+    .hebergements-card {
+        width: 89.6%;
+        height: auto;
+        min-width: 287px;
+        min-height: 170px;
+    }
+    .hebergements-card img {
+        height: 98px;
+        width: 278px;
+        min-height: 57.6%;
+        min-width: 96.86%;
+    }
+    .hebergements-card p {
+        margin: 7px 0 0 16px;
+    }
+    .hebergements-card h6, .hebergements-card .stars {
+        margin: 5px 0 0 16px; 
+    }
+}

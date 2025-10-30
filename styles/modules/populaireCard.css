@@ -56,3 +56,28 @@
         margin-top: 15px; 
     }
 }
+
+@media screen and (max-width: 767px) {
+    .populaire-card {
+        width: 89%;
+        height: auto;
+        min-width: 285px;
+        min-height: 122px;
+    }
+    .populaire-card img {
+        min-width: 38.24%;
+        min-height: 93.4%;
+        width: 109px;
+        height: 114px;
+        margin: 4px 15px 0 5px;
+    }
+    .info-populaire p {
+        margin-top: 15px; 
+    }
+    .info-populaire h6 {
+        margin-top: 5px; 
+    }
+    .info-populaire .stars {
+        margin-top: 35px; 
+    }
+}

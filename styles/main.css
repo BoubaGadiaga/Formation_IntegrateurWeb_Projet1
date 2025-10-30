@@ -39,7 +39,9 @@
 body {
     font-family: var(--body-font);
     font-weight: var(--body-weight);
-    margin: 0;
+    max-width: 1440px;
+    min-width: 320px;
+    margin: 0 auto;
     padding: 0 3.4%;
     box-sizing: border-box;
 }
@@ -60,11 +62,34 @@ h6 {
 }
 
 
-@media screen and (max-width : 768px) {
+@media screen and (min-width: 768px) and (max-width: 992px) {
     :root {
         --head-font-size: 11.75px;
         --title-font-size: 9.6px;
         --body-font-size: 8.53px;
         --price-font-size: 7.46px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    :root {
+        --head-font-size: 13.44px;
+        --title-font-size: 10.96px;
+        --body-font-size: 9.6px;
+        --price-font-size: 8.4px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    :root {
+        --head-font-size: 18.5px;
+        --title-font-size: 14.5px;
+        --body-font-size: 13.5px;
+        --price-font-size: 11px;
+    }
+    body {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
     }
 }
