@@ -1,6 +1,14 @@
-P2_Booki : Transformez une maquette en site web avec HTML & CSS
-Intégration de Maquette - Parcours Openclassrooms Développeur Web
+# Booki : Transformez une maquette en site web avec HTML & CSS
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+## Intégration de Maquette - Parcours Openclassrooms Développeur Web
+
+Booki est une plateforme web de réservation de logements à Marseille.  
+Trouvez l’hébergement idéal – hôtel, auberge ou chambre d’hôtes – pour des vacances de rêve, selon vos envies et votre budget.
+![Booki](https://github.com/Steinshy/OC-Booki/blob/main/assets/Mockup.png)
+
+## Scenario
 Vous avez trouvé votre premier stage en tant que développeur web chez Booki, une petite entreprise proposant un outil de planification de vacances ! Son site permet aux usagers de trouver des hébergements et des activités dans la ville de leur choix. Les hébergements peuvent également être filtrés par thématique, par exemple leur budget ou leur ambiance.
 
 Un nouveau design basé sur les principes du Material Design vient d’être réalisé par Loïc, designer UI.
@@ -33,7 +41,11 @@ Le code doit être valide aux validateurs W3C HTML et CSS.
 La maquette doit être compatible avec les dernières versions de Google Chrome et de Mozilla Firefox. Il faudra tester le prototype sur ces deux navigateurs.
 Le code ne doit pas être versionné avec Git.
 
-🔹 AVEUX
+## Liens utiles
+- [Le site que j'ai fait](https://boubagadiaga.github.io/Formation_IntegrateurWeb_Projet1)
+- [Veritable maquette retrouvée apres des recherches](https://www.figma.com/design/B3eLowtWREc9YXzBcGRAHn/Maquettes-Booki?node-id=3-0&p=f)
+
+## 🔹 AVEUX
 
 Je tiens à préciser que je ne suis pas un élève ayant achété la formation diplomate d'OpenClassrooms.
 J’ai réalisé ce projet de manière autonome, en suivant des ressources et tutoriels disponibles en ligne, ainsi qu’en consultant différents dépôts GitHub publics pour avoir les images desktop et telephone de la maquette(même si après j'ai retrouver les ressources grace a une recherche sur iphone qui n'etait pas dispo sur pc donc ne m'ont pas servi).
