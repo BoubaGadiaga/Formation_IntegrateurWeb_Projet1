@@ -26,14 +26,14 @@
     margin: 0;
 }
 .info-populaire p {
-    margin-top: 11px; 
+    margin-top: 11px;
     color: black;
 }
-.info-populaire h6 {
-    margin-top: 5px; 
+.info-populaire .h6 {
+    margin-top: 5px;
 }
 .info-populaire .stars {
-    margin-top: 30px; 
+    margin-top: 30px;
 }
 
 /* Styles des Cartes d'hébergement (Ajout de l'effet de survol/activation) */
@@ -56,13 +56,13 @@
         margin: 3px 10px 0 3px;
     }
     .info-populaire p {
-        margin-top: 8px; 
+        margin-top: 8px;
     }
-    .info-populaire h6 {
-        margin-top: 3px; 
+    .info-populaire .h6 {
+        margin-top: 3px;
     }
     .info-populaire .stars {
-        margin-top: 15px; 
+        margin-top: 15px;
     }
 }
 
@@ -81,12 +81,12 @@
         margin: 4px 15px 0 5px;
     }
     .info-populaire p {
-        margin-top: 15px; 
+        margin-top: 15px;
     }
-    .info-populaire h6 {
-        margin-top: 5px; 
+    .info-populaire .h6 {
+        margin-top: 5px;
     }
     .info-populaire .stars {
-        margin-top: 35px; 
+        margin-top: 35px;
     }
 }

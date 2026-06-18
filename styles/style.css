@@ -13,7 +13,7 @@ header img {
 }
 
 /*----------Partie recherche---------*/
-.searchPart h1 {
+.searchPart h2 {
     margin-bottom: 4px;
 }
 .searchPart p {
@@ -32,7 +32,7 @@ header img {
     gap: 18px;
     margin-bottom: 26px;
 }
-.filtre > h2 {
+.filtre > h3 {
     margin-right: 2px;
 }
 i.material-symbols-outlined {
@@ -67,9 +67,9 @@ i.material-symbols-outlined {
 .hebergements-marseille {
     min-width: 61%;
     width: 606px;
-    padding-left: 28px; 
+    padding-left: 28px;
 }
-.hebergements-populaire {  
+.hebergements-populaire {
     min-width: 29%;
     width: 289px;
     padding-left: 26px;
@@ -89,7 +89,7 @@ i.material-symbols-outlined {
 .hebergements-conteneur + a {
     color: black;
 }
-.hebergements-marseille h1 {
+.hebergements-marseille h2 {
     margin-bottom: 13px;
 }
 .populaire-header {
@@ -111,7 +111,7 @@ i.material-symbols-outlined {
 }
 
 /*------------Activités-----------*/
-#activitePart h1 {
+#activitePart h2 {
     margin-bottom: 15px;
 }
 .activites-conteneur {
@@ -190,7 +190,7 @@ footer {
     margin: 0 -3.4%;
     padding: 31px 0 35px 3.1%;
     background-color: var(--light-gray);
-    display: flex; 
+    display: flex;
 }
 footer div {
     display: flex;
@@ -219,7 +219,7 @@ footer a:hover {
     }
 
     /*----------Partie recherche---------*/
-    .searchPart h1 {
+    .searchPart h2 {
         margin-bottom: 2px;
     }
     .searchPart > p {
@@ -250,11 +250,11 @@ footer a:hover {
     }
     .hebergements-marseille {
         width: 469px;
-        padding-left: 22px; 
+        padding-left: 22px;
     }
-    .hebergements-populaire {  
+    .hebergements-populaire {
         width: 224px;
-        padding-left: 20px; 
+        padding-left: 20px;
     }
     .hebergementsCard-conteneur {
         gap: 12px;
@@ -269,7 +269,7 @@ footer a:hover {
     }
 
     /*------------Activités-----------*/
-    #activitePart h1 {
+    #activitePart h2 {
         margin-bottom: 10px;
     }
     .activites-conteneur {
@@ -347,7 +347,7 @@ footer a:hover {
        margin: 0 5.3125%;
        margin-bottom: 30px;
     }
-    .searchPart h1 {
+    .searchPart h2 {
         margin-bottom: 13px;
     }
     .searchPart > p {
@@ -360,7 +360,7 @@ footer a:hover {
         gap: 12px;
         margin-bottom: 18px;
     }
-    .filtre > h2 {
+    .filtre > h3 {
         flex-basis: 100%;
     }
     i.material-symbols-outlined {
@@ -386,7 +386,7 @@ footer a:hover {
         background: white;
        padding-left: 5.3125%;
     }
-    .hebergements-populaire {  
+    .hebergements-populaire {
        padding-bottom: 40px;
        padding-left: 5.3125%;
        border-radius: 0;
@@ -415,7 +415,7 @@ footer a:hover {
         margin-bottom: 40px;
         padding-left: 5.3125%;
     }
-    #activitePart h1 {
+    #activitePart h2 {
         margin-bottom: 20px;
     }
     .activites-conteneur {
@@ -489,5 +489,5 @@ footer a:hover {
     footer a {
         margin-bottom: 10px;
     }
-    
+
 }

@@ -26,8 +26,8 @@
     margin: 6px 0 0 9px;
     color: black;
 }
-.hebergements-card h6, .hebergements-card .stars {
-    margin: 4px 0 0 9px; 
+.hebergements-card .h6, .hebergements-card .stars {
+    margin: 4px 0 0 9px;
 }
 
 /* Styles des Cartes d'hébergement (Ajout de l'effet de survol/activation) */
@@ -51,8 +51,8 @@
     .hebergements-card p {
         margin: 3px 0 0 6px;
     }
-    .hebergements-card h6, .hebergements-card .stars {
-        margin: 2px 0 0 6px; 
+    .hebergements-card .h6, .hebergements-card .stars {
+        margin: 2px 0 0 6px;
     }
 }
 @media screen and (max-width: 767px) {
@@ -71,7 +71,7 @@
     .hebergements-card p {
         margin: 7px 0 0 16px;
     }
-    .hebergements-card h6, .hebergements-card .stars {
-        margin: 5px 0 0 16px; 
+    .hebergements-card .h6, .hebergements-card .stars {
+        margin: 5px 0 0 16px;
     }
 }

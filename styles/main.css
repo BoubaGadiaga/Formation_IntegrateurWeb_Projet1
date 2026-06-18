@@ -50,15 +50,17 @@ a, p {
     color: var(--light-black);
     text-decoration: none;
 }
-h1 {
+h2 {
     font-size: var(--head-font-size);
 }
-h2 {
+span,h3 {
+    font-weight: var(--body-weight);
     font-size: var(--title-font-size);
 }
-h6 {
+.h6 {
     font-size: var(--price-font-size);
     font-weight: 500;
+    display: block;
 }
 
 
