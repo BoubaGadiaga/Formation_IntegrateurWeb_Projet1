@@ -89,7 +89,7 @@ i.material-symbols-outlined {
 .hebergements-conteneur + a {
     color: black;
 }
-.hebergements-marseille h2 {
+.hebergements-marseille span {
     margin-bottom: 13px;
 }
 .populaire-header {
@@ -106,7 +106,7 @@ i.material-symbols-outlined {
 .fa-solid.fa-star--gray {
     color: #CECECE;
 }
-.hebergements-marseille a h2:hover {
+.hebergements-marseille a span:hover {
     text-decoration: underline;
 }
 
